@@ -1,9 +1,22 @@
-# 🖼️ Rasm → Word Agent
+<div align="center">
 
-Rasmlarni AI yordamida tahlil qilib, avtomatik **Word (.docx)** hujjat yaratuvchi lokal agent.
+<img src="icon.png" width="120" alt="Rasm Word Agent"/>
 
-> **100% lokal** — internet talab etmaydi. Barcha tahlil sizning kompyuteringizda bajariladi.
+# Rasm → Word Agent
 
+**Rasmlarni AI yordamida tahlil qilib, avtomatik Word hujjat yaratuvchi lokal dastur**
+
+[![Download EXE](https://img.shields.io/badge/⬇%20Yuklab%20olish-RasmWordAgent.exe-2563EB?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Saidmurodjon/image-word-agent/releases/latest/download/RasmWordAgent.exe)
+[![Release](https://img.shields.io/github/v/release/Saidmurodjon/image-word-agent?style=for-the-badge&color=22C55E)](https://github.com/Saidmurodjon/image-word-agent/releases)
+[![License](https://img.shields.io/badge/litsenziya-MIT-8B8FA8?style=for-the-badge)](LICENSE)
+
+> ✅ Python o'rnatish **shart emas** — faqat yuklab ishga tushiring  
+> ✅ 100% lokal — internet talab etmaydi  
+> ✅ Windows 10/11
+
+</div>
+
+---
 ---
 
 ## ✨ Xususiyatlar
