@@ -87,4 +87,6 @@ python agent.py /path/ --model moondream
 
 ---
 
-## 📁 Loyiha tuzilishi
+## 🖥️ UI Ko'rinishi
+
+![Rasm → Word Agent](image.png)
